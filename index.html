@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in - Mlango</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230E5A43'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23F3B63F'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="auth">
+    <aside class="auth__panel">
+      <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>Mlango</a>
+      <div class="auth__hero">
+        <p class="auth__hello">Karibu</p>
+        <p class="auth__lead">Karibu means welcome in Swahili. Sign in to open your dashboard.</p>
+      </div>
+    </aside>
+
+    <main class="auth__main">
+      <div class="auth__card">
+        <h1>Sign in</h1>
+        <p class="auth__sub">Enter your email and password to continue.</p>
+
+        <div class="alert alert--error" id="formError" role="alert" hidden></div>
+
+        <form id="loginForm" novalidate>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required>
+          </div>
+
+          <div class="field">
+            <label for="password">Password</label>
+            <div class="field__control">
+              <input id="password" name="password" type="password" autocomplete="current-password" required>
+              <button class="field__toggle" type="button" data-toggle-password="password" aria-pressed="false">Show</button>
+            </div>
+          </div>
+
+          <button class="btn btn--primary" type="submit" id="submitBtn">Sign in</button>
+        </form>
+
+        <p class="auth__switch">New here? <a href="register.html">Create an account</a></p>
+      </div>
+    </main>
+  </div>
+
+  <script type="module" src="js/login.js"></script>
+</body>
+</html>

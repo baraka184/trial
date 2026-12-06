@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard - Mlango</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230E5A43'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23F3B63F'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="dashboard.html"><span class="brand__mark" aria-hidden="true"></span>Mlango</a>
+      <div class="topbar__user">
+        <span class="topbar__name" id="topName"></span>
+        <button class="btn btn--ghost btn--small" type="button" id="logout" hidden>Sign out</button>
+      </div>
+    </div>
+  </header>
+
+  <p class="loading" id="loading" role="status">Loading your account…</p>
+
+  <main class="dash" id="dash" hidden>
+    <section class="hello">
+      <h1 id="greeting"></h1>
+      <p>You are signed in. Only logged-in users can see this page.</p>
+    </section>
+
+    <div class="cards">
+      <section class="card" aria-labelledby="accountTitle">
+        <h2 id="accountTitle">Your account</h2>
+        <dl class="details">
+          <div class="details__row"><dt>Name</dt><dd id="userName"></dd></div>
+          <div class="details__row"><dt>Email</dt><dd id="userEmail"></dd></div>
+          <div class="details__row">
+            <dt>User ID</dt>
+            <dd class="details__id" id="userId"></dd>
+            <button class="link-btn" type="button" id="copyId">Copy</button>
+          </div>
+          <div class="details__row"><dt>Member since</dt><dd id="memberSince"></dd></div>
+        </dl>
+      </section>
+
+      <section class="card" aria-labelledby="sessionsTitle">
+        <h2 id="sessionsTitle">Signed-in devices</h2>
+        <ul class="sessions" id="sessionList"><li>Loading…</li></ul>
+        <button class="btn btn--ghost" type="button" id="logoutAll">Sign out of all devices</button>
+      </section>
+    </div>
+  </main>
+
+  <script type="module" src="js/dashboard.js"></script>
+</body>
+</html>
